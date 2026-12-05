@@ -35,37 +35,37 @@ const facilityIconMap: Record<string, LucideIcon> = {
 
 const facilityImageMap: Record<string, { image: string; tagEn: string; tagMr: string }> = {
   'opd-ipd': {
-    image: '/images/facility-ipd.jpg',
+    image: '/images/facility-patient-room.jpg',
     tagEn: '24/7 Monitored Inpatient & Private Outpatient Suites',
     tagMr: '२४ तास वैद्यकीय देखरेखीखाली अंतररुग्ण व बाह्यरुग्ण कक्ष',
   },
   'eeg-diagnostics': {
-    image: '/images/facility-eeg.jpg',
+    image: '/images/facility-eeg-electrodes.jpg',
     tagEn: '32-Channel Digital Video EEG Brainwave Workstation',
     tagMr: '३२-चॅनेल डिजिटल व्हिडिओ ईईजी मेंदू आलेख प्रणाली',
   },
   'mbt-machine': {
-    image: '/images/facility-therapy.jpg',
+    image: '/images/facility-mbt-relaxation.jpg',
     tagEn: 'Multi-Behavior Therapy & Neuro-Relaxation Suite',
     tagMr: 'मल्टी-बिहेविअर थेरेपी व न्यूरो-रिलॅक्सेशन कक्ष',
   },
   'ect-facility': {
-    image: '/images/facility-consultation.jpg',
+    image: '/images/facility-ect-room.jpg',
     tagEn: 'Ultra-Modern Supervised Clinical Treatment Suite',
     tagMr: 'भूलतज्ज्ञांच्या देखरेखीखाली सुरक्षित क्लिनिकल उपचार',
   },
   'ecg-pathology': {
-    image: '/images/facility-consultation.jpg',
+    image: '/images/facility-ecg-tracing.jpg',
     tagEn: 'Direct In-House ECG & Pathology Laboratory Workstation',
     tagMr: 'क्लिनिकमध्येच उपलब्ध ईसीजी व रक्त तपासणी लॅब',
   },
   'visiting-specialists': {
-    image: '/images/about-listening.jpg',
+    image: '/images/facility-specialists-review.jpg',
     tagEn: 'Cross-Specialty Physician & Neurologist Panel On-Call',
     tagMr: 'न्युरोलॉजिस्ट व फिजिशियन तज्ज्ञ डॉक्टरांचा सल्ला',
   },
   'affordable-concessions': {
-    image: '/images/care/care-general.jpg',
+    image: '/images/facility-concessions-care.jpg',
     tagEn: 'Dedicated Subsidized Healthcare Care Desk',
     tagMr: 'शेतकरी व गरजू कुटुंबांसाठी विशेष सवलत डेस्क',
   },
@@ -77,7 +77,7 @@ export const FacilitiesSection: React.FC<FacilitiesSectionProps> = ({ language }
   const previewTilt = useTilt3D(6);
 
   const currentMedia = facilityImageMap[selectedFacility.id] || {
-    image: '/images/facility-ipd.jpg',
+    image: '/images/facility-patient-room.jpg',
     tagEn: 'Clinical Infrastructure',
     tagMr: 'क्लिनिकल पायाभूत सुविधा',
   };

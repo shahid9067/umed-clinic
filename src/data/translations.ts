@@ -44,7 +44,7 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     docHeading: 'A Steady, Compassionate Presence In Moments Of Uncertainty.',
     docLead: 'Dr. Shradha (Niture) Patrike combines extensive clinical psychiatric training with an unhurried, empathetic approach. Her practice is rooted in the belief that feeling truly heard is the essential starting point of recovery.',
     readFullBio: 'Read Doctor’s Full Profile',
-    consultationHours: 'Consultation Hours: Mon – Sat (10:00 AM – 8:00 PM)',
+    consultationHours: 'Consultation Hours: Mon – Sat (11:00 AM – 5:00 PM)',
 
     // Care
     careEyebrow: 'Specialized Clinical Areas',
@@ -85,7 +85,7 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     visitAddressTitle: 'Clinic Location',
     visitAddressValue: 'Behind Hotel Anjani, Shivaji Chowk, Latur, Maharashtra 413512',
     visitHoursTitle: 'Consultation Timings',
-    visitHoursWeekday: 'Monday To Saturday: 10:00 AM – 8:00 PM',
+    visitHoursWeekday: 'Monday To Saturday: 11:00 AM – 5:00 PM',
     visitHoursSunday: 'Sunday: Prior Appointment / Emergency',
     visitContactTitle: 'Direct Clinic Lines',
     visitEmailTitle: 'Official Email',
@@ -103,9 +103,9 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     dayToday: 'Today (Earliest Available)',
     dayTomorrow: 'Tomorrow',
     dayThisWeek: 'This Week',
-    timeMorning: 'Morning (10:00 AM – 1:00 PM)',
-    timeAfternoon: 'Afternoon (1:00 PM – 4:00 PM)',
-    timeEvening: 'Evening (4:00 PM – 8:00 PM)',
+    timeMorning: 'Morning (11:00 AM – 1:00 PM)',
+    timeAfternoon: 'Afternoon (1:00 PM – 3:00 PM)',
+    timeEvening: 'Late Afternoon (3:00 PM – 5:00 PM)',
     btnSendWhatsApp: 'Send Request Via WhatsApp',
     orCallDirectly: 'Or Call Our Clinic Directly:',
 
@@ -159,7 +159,7 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     docHeading: 'कठीण प्रसंगात विश्वासाचा आणि आधाराचा हात.',
     docLead: 'डॉ. श्रद्धा (नितूरे) पत्रिके या वैद्यकीय ज्ञान आणि संवेदनशील संवाद यांच्या मिलाफातून रुग्णांवर उपचार करतात. रुग्णाचे म्हणणे शांतपणे ऐकून घेणे हीच उपचारांची खरी पहिली पायरी असते असा त्यांचा विश्वास आहे.',
     readFullBio: 'डॉक्टरांची सविस्तर माहिती पहा',
-    consultationHours: 'भेटण्याची वेळ: सोमवार ते शनिवार (सकाळी १०:०० ते रात्री ८:००)',
+    consultationHours: 'भेटण्याची वेळ: सोमवार ते शनिवार (सकाळी ११:०० ते सायंकाळी ५:००)',
 
     // Care
     careEyebrow: 'विशेष उपचार विभाग',
@@ -200,7 +200,7 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     visitAddressTitle: 'क्लिनिकचा पत्ता',
     visitAddressValue: 'हॉटेल अंजनीच्या मागे, छत्रपती शिवाजी महाराज चौक, लातूर, महाराष्ट्र ४१३५१२',
     visitHoursTitle: 'तपासणीच्या वेळा',
-    visitHoursWeekday: 'सोमवार ते शनिवार: सकाळी १०:०० ते रात्री ८:००',
+    visitHoursWeekday: 'सोमवार ते शनिवार: सकाळी ११:०० ते सायंकाळी ५:००',
     visitHoursSunday: 'रविवार: पूर्व नियोजित वेळेनुसार / तातडीची सेवा',
     visitContactTitle: 'थेट संपर्क क्रमांक',
     visitEmailTitle: 'ईमेल पत्ता',
@@ -218,9 +218,9 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     dayToday: 'आज (शक्य तितक्या लवकर)',
     dayTomorrow: 'उद्या',
     dayThisWeek: 'या आठवड्यात',
-    timeMorning: 'सकाळ (१०:०० ते ०१:००)',
-    timeAfternoon: 'दुपार (०१:०० ते ०४:००)',
-    timeEvening: 'संध्याकाळ (०४:०० ते ०८:००)',
+    timeMorning: 'सकाळ (११:०० ते ०१:००)',
+    timeAfternoon: 'दुपार (०१:०० ते ०३:००)',
+    timeEvening: 'सायंकाळ (०३:०० ते ०५:००)',
     btnSendWhatsApp: 'व्हॉट्सअ‍ॅपवर संदेश पाठवा',
     orCallDirectly: 'किंवा थेट फोनवर संपर्क साधा:',
 

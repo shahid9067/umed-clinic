@@ -272,7 +272,7 @@ export const Header: React.FC<HeaderProps> = ({ language, setLanguage, onOpenBoo
               <div className="flex items-center justify-between text-[11px] text-slate-500 pt-1">
                 <span className="flex items-center gap-1">
                   <Clock size={11} className="text-gold-600" />
-                  <span>10 AM – 8 PM</span>
+                  <span>11 AM – 5 PM</span>
                 </span>
                 <span className="flex items-center gap-1">
                   <MapPin size={11} className="text-gold-600" />

@@ -41,8 +41,8 @@ const indicationTags: Record<string, { en: string[]; mr: string[] }> = {
     mr: ['पॅनिक अटॅक', 'छातीत धडधड', 'अनामिक भीती', 'सतत चिंता'],
   },
   'de-addiction': {
-    en: ['Alcohol Detox', 'Tobacco/Gutkha', 'Safe IPD', 'Relapse Prevention'],
-    mr: ['दारू मुक्ती', 'तंबाखू/गुटखा', 'अंतररुग्ण विभाग', 'पुनर्वसन'],
+    en: ['Withdrawal Management', 'Emergency Admissions', 'Individual & Group Counselling', 'Relapse Prevention'],
+    mr: ['विड्रॉल व्यवस्थापन', 'तातडीचे दाखल उपचार', 'वैयक्तिक व गट समुपदेशन', 'पुनरावृत्ती प्रतिबंध'],
   },
   'geriatric-sleep': {
     en: ['Insomnia', 'Memory Loss', 'Dementia Care', 'Senior Anxiety'],

@@ -23,8 +23,8 @@ export const Hero: React.FC<HeroProps> = ({ language, onOpenBooking }) => {
   const rightCardTilt = useTilt3D<HTMLDivElement>({ maxTilt: 10, scale: 1.04 });
 
   // Counting animation for hero page numbers
-  const { ref: heroStatRef, value: heroPatientCount } = useCountUp({
-    end: 5000,
+  const { ref: heroStatRef, value: heroYearsCount } = useCountUp({
+    end: 5,
     suffix: '+',
     duration: 2200,
   });
@@ -110,7 +110,7 @@ export const Hero: React.FC<HeroProps> = ({ language, onOpenBooking }) => {
               </>
             ) : (
               <>
-                <span className="drop-shadow-xs font-sans font-semibold">A Clearer Mind</span><br />
+                <span className="drop-shadow-xs font-sans font-semibold">A Healthy Mind</span><br />
                 <span className="relative inline-block italic font-normal font-serif text-gold-600 pb-1">
                   For A Brighter You.
                   <svg
@@ -352,30 +352,19 @@ export const Hero: React.FC<HeroProps> = ({ language, onOpenBooking }) => {
             </div>
           </div>
 
-          {/* Bottom Left Social Proof Stack with Counting Animation */}
+          {/* Bottom Left Experience Badge with Counting Animation */}
           <div className="absolute bottom-4 left-4 sm:left-10 lg:left-16 z-20 hidden md:block">
-            <div ref={heroStatRef} className="space-y-1.5 p-3 rounded-2xl glass-card-luxury border border-white/80 shadow-md">
-              <p className="text-[11px] font-semibold text-slate-700">
-                {language === 'mr'
-                  ? `${heroPatientCount} समाधानी रुग्ण व कुटुंबे`
-                  : `Trusted by ${heroPatientCount} patients & families`}
+            <div ref={heroStatRef} className="flex items-center gap-3 p-3 pr-4 rounded-2xl glass-card-luxury border border-white/80 shadow-md">
+              <span className="font-display text-2xl font-bold text-teal-brand tracking-tight">
+                {heroYearsCount}
+              </span>
+              <p className="text-[11px] font-semibold text-slate-700 leading-snug text-left">
+                {language === 'mr' ? (
+                  <>वर्षांचा<br />वैद्यकीय अनुभव</>
+                ) : (
+                  <>Years of<br />Clinical Experience</>
+                )}
               </p>
-              <div className="flex items-center -space-x-2">
-                <img
-                  src="/images/doctor_image.jpeg"
-                  alt="Dr. Shradha Patrike"
-                  className="h-6 w-6 rounded-full border-2 border-white object-cover shadow-xs"
-                />
-                <div className="h-6 w-6 rounded-full bg-teal-100 text-teal-800 text-[9px] font-bold flex items-center justify-center border-2 border-white">
-                  SP
-                </div>
-                <div className="h-6 w-6 rounded-full bg-amber-100 text-amber-800 text-[9px] font-bold flex items-center justify-center border-2 border-white">
-                  RK
-                </div>
-                <div className="h-6 w-6 rounded-full bg-slate-200 text-slate-700 text-[9px] font-bold flex items-center justify-center border-2 border-white">
-                  +
-                </div>
-              </div>
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, UserCheck, Activity, Building, LucideIcon } from 'lucide-react';
+import { ShieldCheck, Activity, Building, LucideIcon } from 'lucide-react';
 import { Language } from '../types/clinic';
 import { useCountUp } from '../hooks/useCountUp';
 
@@ -57,14 +57,6 @@ const TickerItem: React.FC<{
 export const StatsTicker: React.FC<StatsTickerProps> = ({ language }) => {
   const statConfigs: StatConfig[] = [
     {
-      end: 5000,
-      suffix: '+',
-      fallbackValue: '5,000+',
-      labelEn: 'Patients & Families Guided',
-      labelMr: 'उपचार घेतलेले समाधानी रुग्ण',
-      icon: UserCheck,
-    },
-    {
       end: 100,
       suffix: '%',
       fallbackValue: '100%',
@@ -73,9 +65,9 @@ export const StatsTicker: React.FC<StatsTickerProps> = ({ language }) => {
       icon: ShieldCheck,
     },
     {
-      end: 10,
+      end: 5,
       suffix: '+',
-      fallbackValue: '10+ Yrs',
+      fallbackValue: '5+ Yrs',
       labelEn: 'Years Clinical Experience',
       labelMr: 'वर्षांचा समर्पित वैद्यकीय अनुभव',
       icon: Activity,
@@ -96,8 +88,8 @@ export const StatsTicker: React.FC<StatsTickerProps> = ({ language }) => {
       <div className="absolute inset-0 bg-[radial-gradient(#b88e38_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* 4 Interactive 3D Stat Blocks with Counting Animation */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {/* 3 Interactive 3D Stat Blocks with Counting Animation */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
           {statConfigs.map((cfg, idx) => (
             <TickerItem key={idx} config={cfg} language={language} />
           ))}

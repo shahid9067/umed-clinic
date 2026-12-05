@@ -54,16 +54,16 @@ const ARC_SLIDES: ArcSlideItem[] = [
   },
   {
     id: 'refreshed-walk',
-    image: '/images/arc-refreshed-walk.jpg',
-    altEn: 'Refreshed active wellness and clarity',
+    image: '/images/arc-peaceful-nature.jpg',
+    altEn: 'Group practising morning yoga by the sea for daily vitality',
     altMr: 'सकारात्मक ऊर्जा व नवा उत्साह',
     tagEn: 'Daily Vitality',
     tagMr: 'नवा उत्साह',
   },
   {
     id: 'peaceful-nature',
-    image: '/images/arc-peaceful-nature.jpg',
-    altEn: 'Serene nature and mindful calm',
+    image: '/images/hero-wellness-peaceful.png',
+    altEn: 'Calm, focused woman with eyes closed in clear-minded reflection',
     altMr: 'निसर्गाच्या सान्निध्यात मनःशांती',
     tagEn: 'Clarity of Mind',
     tagMr: 'विचारांची स्पष्टता',
@@ -391,8 +391,8 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ language }) => {
                 {/* Top Image Window */}
                 <div className="mt-4 relative h-36 rounded-2xl overflow-hidden shadow-sm border border-slate-100">
                   <img
-                    src="/images/about-listening.jpg"
-                    alt="Dr. Shradha listening attentively in private consultation"
+                    src="/images/about-consultation-listening.jpg"
+                    alt="Counsellor listening attentively and taking notes during a private consultation"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
@@ -463,8 +463,8 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ language }) => {
                 {/* Top Image Window */}
                 <div className="mt-4 relative h-36 rounded-2xl overflow-hidden shadow-sm border border-slate-100">
                   <img
-                    src="/images/facility-eeg.jpg"
-                    alt="In-house 32-channel digital EEG workstation"
+                    src="/images/about-brain-scan-review.jpg"
+                    alt="Doctor reviewing brain scan images on a tablet"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

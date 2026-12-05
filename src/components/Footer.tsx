@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, Clock, ArrowUp, Instagram, Sparkles } from 'lucide-react';
+import { Mail, Phone, MapPin, Clock, ArrowUp, Sparkles } from 'lucide-react';
 import { Language } from '../types/clinic';
 import { CLINIC_CONTACT, DOCTOR_INFO } from '../data/clinicData';
 import { TRANSLATIONS } from '../data/translations';
@@ -131,17 +131,22 @@ export const Footer: React.FC<FooterProps> = ({ language }) => {
           <p>© {new Date().getFullYear()} UMED Centre For Mental Health, Latur. {t.footerRights}</p>
 
           {/* Boostimize Attribution Link */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs">
+          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-black/60 border border-white/10 text-xs">
             <Sparkles size={13} className="text-gold-400 shrink-0" />
             <span className="text-teal-200">Created By</span>
             <a
-              href="https://www.instagram.com/boostimize.media/"
+              href="https://www.boostimize.in/"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 font-bold text-gold-400 hover:text-white transition-colors duration-200 group"
+              className="inline-flex items-center hover:opacity-80 transition-opacity duration-200"
             >
-              <Instagram size={13} className="text-gold-400 group-hover:scale-110 transition-transform" />
-              <span className="underline underline-offset-2">Boostimize</span>
+              <img
+                src="/images/boostimize-logo.png"
+                alt="Boostimize"
+                width={123}
+                height={20}
+                className="h-5 w-auto"
+              />
             </a>
           </div>
 

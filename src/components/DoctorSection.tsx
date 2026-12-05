@@ -91,7 +91,7 @@ export const DoctorSection: React.FC<DoctorSectionProps> = ({ language, onOpenBo
                     </p>
                   </div>
                   <p className="text-xs font-bold text-teal-brand mt-0.5">
-                    Mon – Sat: 10 AM – 8 PM
+                    Mon – Sat: 11 AM – 5 PM
                   </p>
                 </div>
               </div>
@@ -100,7 +100,7 @@ export const DoctorSection: React.FC<DoctorSectionProps> = ({ language, onOpenBo
               <div className="absolute top-4 -right-3 rounded-2xl bg-white/95 backdrop-blur-md px-3.5 py-1.5 shadow-lg border border-gold-300/60 flex items-center gap-1.5 z-20">
                 <Stethoscope size={13} className="text-gold-600" />
                 <span className="text-xs font-bold text-teal-brand">
-                  {language === 'mr' ? '१०+ वर्षे वैद्यकीय अनुभव' : '10+ Yrs Clinical Experience'}
+                  {language === 'mr' ? '५+ वर्षे वैद्यकीय अनुभव' : '5+ Yrs Clinical Experience'}
                 </span>
               </div>
             </div>

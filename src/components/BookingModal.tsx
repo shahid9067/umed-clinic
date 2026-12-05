@@ -21,7 +21,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
 
   const [service, setService] = useState(initialServiceId || 'psychiatric-consultation');
   const [preferredDay, setPreferredDay] = useState('Today (Earliest available)');
-  const [preferredTime, setPreferredTime] = useState('Morning (10:00 AM – 1:00 PM)');
+  const [preferredTime, setPreferredTime] = useState('Morning (11:00 AM – 1:00 PM)');
   const [patientName, setPatientName] = useState('');
   const [phone, setPhone] = useState('');
   const [notes, setNotes] = useState('');
@@ -166,9 +166,9 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 onChange={(e) => setPreferredTime(e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-teal-900/15 bg-slate-50/60 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-gold-400"
               >
-                <option value="Morning (10:00 AM – 1:00 PM)">{t.timeMorning}</option>
-                <option value="Afternoon (1:00 PM – 4:00 PM)">{t.timeAfternoon}</option>
-                <option value="Evening (4:00 PM – 8:00 PM)">{t.timeEvening}</option>
+                <option value="Morning (11:00 AM – 1:00 PM)">{t.timeMorning}</option>
+                <option value="Afternoon (1:00 PM – 3:00 PM)">{t.timeAfternoon}</option>
+                <option value="Late Afternoon (3:00 PM – 5:00 PM)">{t.timeEvening}</option>
               </select>
             </div>
           </div>
